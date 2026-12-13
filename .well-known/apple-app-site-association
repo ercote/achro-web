@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["QJQKX982W8.com.ercote.achro"],
+        "components": [
+          { "/": "/open", "comment": "Opens Achro when installed" },
+          { "/": "/open/*", "comment": "Reserved for future deep links (e.g. shared presets)" }
+        ]
+      }
+    ]
+  }
+}
