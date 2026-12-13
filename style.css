@@ -10,12 +10,12 @@ html { background: #000; color: var(--fg); -webkit-text-size-adjust: 100%; }
 body { margin: 0; font: 17px/1.55 var(--sans); }
 a { color: var(--fg); text-underline-offset: 3px; }
 .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
-header.top { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; }
+header.top { display: flex; justify-content: space-between; align-items: center; padding-block: 22px; }
 .mark { font: 600 15px var(--mono); letter-spacing: 0.35em; text-decoration: none; }
 nav a { font: 500 12px var(--mono); letter-spacing: 0.15em; color: var(--dim); text-decoration: none; margin-left: 22px; }
 nav a:hover { color: var(--fg); }
 .label { font: 600 11px var(--mono); letter-spacing: 0.25em; color: var(--dim); text-transform: uppercase; }
-.hero { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center; padding: 56px 0 88px; }
+.hero { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center; padding-block: 56px 88px; }
 .hero h1 { font: 600 clamp(40px, 6vw, 72px)/1.02 var(--sans); letter-spacing: -0.02em; margin: 14px 0 22px; }
 .hero p { color: var(--dim); font-size: 19px; max-width: 30em; margin: 0 0 30px; }
 .cta { display: inline-block; font: 600 13px var(--mono); letter-spacing: 0.18em; padding: 14px 22px; border: 1.5px solid var(--fg); border-radius: 999px; text-decoration: none; }
@@ -42,7 +42,7 @@ section > .wrap > p { color: var(--dim); max-width: 40em; }
 .list li span { color: var(--dim); font-size: 16px; }
 footer { border-top: 1px solid var(--line); padding: 36px 0 56px; font: 12px var(--mono); color: var(--dim); letter-spacing: 0.06em; }
 footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
-.prose { max-width: 680px; padding: 40px 0 80px; }
+.prose { max-width: 680px; padding-block: 40px 80px; }
 .prose h1 { font: 600 40px/1.1 var(--sans); margin: 12px 0 28px; }
 .prose h2 { font: 600 13px var(--mono); letter-spacing: 0.2em; margin: 40px 0 10px; }
 .prose p, .prose li { color: var(--dim); }
